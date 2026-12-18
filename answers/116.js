@@ -1,0 +1,2 @@
+// 116. 填充每个节点的下一个右侧节点指针 — reference solution
+var connect = function (root) {if (!root) return root;const q = [root];let head = 0;while (head < q.length) {const size = q.length - head;let prev = null;for (let i = 0; i < size; i++) {  const node = q[head++];  if (prev) prev.next = node;  prev = node;  if (node.left) q.push(node.left);  if (node.right) q.push(node.right);}prev.next = null;}return root;}

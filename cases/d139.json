@@ -1,0 +1,200 @@
+{
+  "key": "d139",
+  "fn": "wordBreak",
+  "types": [
+    "string",
+    "strArray"
+  ],
+  "returns": "boolean",
+  "compare": "exact",
+  "cases": [
+    {
+      "label": "示例",
+      "args": [
+        "leetcode",
+        [
+          "leet",
+          "code"
+        ]
+      ],
+      "expected": true,
+      "source": "handbook"
+    },
+    {
+      "label": "示例",
+      "args": [
+        "catsandog",
+        [
+          "cats",
+          "dog",
+          "sand",
+          "and",
+          "cat"
+        ]
+      ],
+      "expected": false,
+      "source": "handbook"
+    },
+    {
+      "label": "随机2",
+      "args": [
+        "abaac",
+        [
+          "bbc",
+          "caa"
+        ]
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机3",
+      "args": [
+        "cb",
+        [
+          "cca"
+        ]
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机4",
+      "args": [
+        "acbbcc",
+        [
+          "cca",
+          "cab",
+          "abc"
+        ]
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机5",
+      "args": [
+        "a",
+        [
+          "bbb",
+          "cba",
+          "abb",
+          "aba"
+        ]
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机6",
+      "args": [
+        "aaaab",
+        [
+          "bba",
+          "aca"
+        ]
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机7",
+      "args": [
+        "abaabb",
+        [
+          "cba",
+          "bac"
+        ]
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机8",
+      "args": [
+        "aabbbc",
+        [
+          "ccc"
+        ]
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机9",
+      "args": [
+        "cbbbc",
+        [
+          "baa",
+          "bcb",
+          "aca",
+          "caa"
+        ]
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机10",
+      "args": [
+        "aabb",
+        [
+          "bac",
+          "bca"
+        ]
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机11",
+      "args": [
+        "a",
+        [
+          "cab",
+          "bcc"
+        ]
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机12",
+      "args": [
+        "bbc",
+        [
+          "bba",
+          "aab",
+          "bca",
+          "bbc"
+        ]
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机13",
+      "args": [
+        "ab",
+        [
+          "aab"
+        ]
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机14",
+      "args": [
+        "bcbc",
+        [
+          "cbb",
+          "cbb",
+          "bbb",
+          "cca"
+        ]
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机15",
+      "args": [
+        "ccca",
+        [
+          "aaa",
+          "bca",
+          "abc"
+        ]
+      ],
+      "source": "random"
+    }
+  ]
+}

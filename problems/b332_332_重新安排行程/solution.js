@@ -1,0 +1,7 @@
+// 332. 重新安排行程
+// 补全下面的函数，不要改动函数名和参数。
+
+var findItinerary = function (tickets) {
+  // TODO: 在这里写你的解法
+  
+};

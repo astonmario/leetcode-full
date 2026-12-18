@@ -1,0 +1,11 @@
+{
+  "name": "local-leetcode",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline algorithm practice tool (binary tree / backtracking / greedy / DP, 105 problems), with an independent verifier.",
+  "scripts": {
+    "verify": "node verify.js",
+    "list": "node verify.js list",
+    "test": "node test.js"
+  }
+}

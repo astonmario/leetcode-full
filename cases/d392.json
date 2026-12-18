@@ -1,0 +1,142 @@
+{
+  "key": "d392",
+  "fn": "isSubsequence",
+  "types": [
+    "string",
+    "string"
+  ],
+  "returns": "boolean",
+  "compare": "exact",
+  "cases": [
+    {
+      "label": "示例",
+      "args": [
+        "abc",
+        "ahbgdc"
+      ],
+      "expected": true,
+      "source": "handbook"
+    },
+    {
+      "label": "示例",
+      "args": [
+        "axc",
+        "ahbgdc"
+      ],
+      "expected": false,
+      "source": "handbook"
+    },
+    {
+      "label": "随机2",
+      "args": [
+        "bacb",
+        "cca"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机3",
+      "args": [
+        "a",
+        "bbcacc"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机4",
+      "args": [
+        "cbcbba",
+        "aaaabb"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机5",
+      "args": [
+        "aca",
+        "bcc"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机6",
+      "args": [
+        "aaabbc",
+        "ca"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机7",
+      "args": [
+        "aacaca",
+        "ccc"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机8",
+      "args": [
+        "bac",
+        "ca"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机9",
+      "args": [
+        "abbb",
+        "cbbcb"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机10",
+      "args": [
+        "ccabbc",
+        "aacbbc"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机11",
+      "args": [
+        "c",
+        "a"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机12",
+      "args": [
+        "ab",
+        "acba"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机13",
+      "args": [
+        "cacaa",
+        "bc"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机14",
+      "args": [
+        "ca",
+        "c"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机15",
+      "args": [
+        "cabbbb",
+        "bcc"
+      ],
+      "source": "random"
+    }
+  ]
+}

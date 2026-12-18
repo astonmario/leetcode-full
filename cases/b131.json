@@ -1,0 +1,139 @@
+{
+  "key": "b131",
+  "fn": "partition",
+  "types": [
+    "string"
+  ],
+  "returns": "array2d",
+  "compare": "unordered",
+  "cases": [
+    {
+      "label": "示例",
+      "args": [
+        "aab"
+      ],
+      "expected": [
+        [
+          "a",
+          "a",
+          "b"
+        ],
+        [
+          "aa",
+          "b"
+        ]
+      ],
+      "source": "handbook"
+    },
+    {
+      "label": "示例",
+      "args": [
+        "a"
+      ],
+      "expected": [
+        [
+          "a"
+        ]
+      ],
+      "source": "handbook"
+    },
+    {
+      "label": "边界",
+      "args": [
+        ""
+      ],
+      "source": "boundary"
+    },
+    {
+      "label": "边界",
+      "args": [
+        "a"
+      ],
+      "source": "boundary"
+    },
+    {
+      "label": "边界",
+      "args": [
+        "abc"
+      ],
+      "source": "boundary"
+    },
+    {
+      "label": "随机5",
+      "args": [
+        "ccbcaa"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机6",
+      "args": [
+        "abba"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机7",
+      "args": [
+        "aaaccc"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机8",
+      "args": [
+        "cc"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机9",
+      "args": [
+        "bcaba"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机10",
+      "args": [
+        "ccab"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机11",
+      "args": [
+        "cbbaab"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机12",
+      "args": [
+        "cbcccb"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机13",
+      "args": [
+        "b"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机14",
+      "args": [
+        "aa"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机15",
+      "args": [
+        "aabc"
+      ],
+      "source": "random"
+    }
+  ]
+}

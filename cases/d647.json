@@ -1,0 +1,125 @@
+{
+  "key": "d647",
+  "fn": "countSubstrings",
+  "types": [
+    "string"
+  ],
+  "returns": "number",
+  "compare": "exact",
+  "cases": [
+    {
+      "label": "示例",
+      "args": [
+        "abc"
+      ],
+      "expected": 3,
+      "source": "handbook"
+    },
+    {
+      "label": "示例",
+      "args": [
+        "aaa"
+      ],
+      "expected": 6,
+      "source": "handbook"
+    },
+    {
+      "label": "边界",
+      "args": [
+        "a"
+      ],
+      "source": "boundary"
+    },
+    {
+      "label": "边界",
+      "args": [
+        "abc"
+      ],
+      "source": "boundary"
+    },
+    {
+      "label": "随机4",
+      "args": [
+        "cbb"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机5",
+      "args": [
+        "aabcca"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机6",
+      "args": [
+        "bcaac"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机7",
+      "args": [
+        "aabccb"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机8",
+      "args": [
+        "ac"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机9",
+      "args": [
+        "bacaa"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机10",
+      "args": [
+        "bbcbb"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机11",
+      "args": [
+        "aba"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机12",
+      "args": [
+        "acbb"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机13",
+      "args": [
+        "acca"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机14",
+      "args": [
+        "bbbca"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机15",
+      "args": [
+        "aca"
+      ],
+      "source": "random"
+    }
+  ]
+}

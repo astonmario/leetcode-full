@@ -1,0 +1,214 @@
+{
+  "key": "111",
+  "fn": "minDepth",
+  "types": [
+    "tree"
+  ],
+  "returns": "number",
+  "compare": "exact",
+  "cases": [
+    {
+      "label": "示例",
+      "args": [
+        [
+          3,
+          9,
+          20,
+          null,
+          null,
+          15,
+          7
+        ]
+      ],
+      "expected": 2,
+      "source": "handbook"
+    },
+    {
+      "label": "示例",
+      "args": [
+        [
+          2,
+          null,
+          3,
+          null,
+          4,
+          null,
+          5,
+          null,
+          6
+        ]
+      ],
+      "expected": 5,
+      "source": "handbook"
+    },
+    {
+      "label": "边界",
+      "args": [],
+      "source": "boundary"
+    },
+    {
+      "label": "边界",
+      "args": [
+        [
+          7
+        ]
+      ],
+      "source": "boundary"
+    },
+    {
+      "label": "边界",
+      "args": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "source": "boundary"
+    },
+    {
+      "label": "随机5",
+      "args": [
+        [
+          67,
+          69,
+          22,
+          86,
+          null,
+          null,
+          null,
+          15,
+          44
+        ]
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机6",
+      "args": [
+        [
+          74,
+          70
+        ]
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机7",
+      "args": [
+        [
+          9,
+          51,
+          54,
+          null,
+          31,
+          99,
+          30
+        ]
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机8",
+      "args": [
+        [
+          18
+        ]
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机9",
+      "args": [
+        [
+          57,
+          66,
+          null,
+          42
+        ]
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机10",
+      "args": [
+        [
+          81,
+          19,
+          1
+        ]
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机11",
+      "args": [
+        [
+          3,
+          34,
+          55,
+          41,
+          null,
+          null,
+          null,
+          null,
+          66
+        ]
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机12",
+      "args": [
+        [
+          11
+        ]
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机13",
+      "args": [
+        [
+          75,
+          11,
+          null,
+          96,
+          null,
+          null,
+          89
+        ]
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机14",
+      "args": [
+        [
+          97,
+          43,
+          77,
+          42,
+          null,
+          null,
+          null,
+          99,
+          null,
+          64,
+          null,
+          59
+        ]
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机15",
+      "args": [
+        [
+          92
+        ]
+      ],
+      "source": "random"
+    }
+  ]
+}

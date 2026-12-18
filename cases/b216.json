@@ -1,0 +1,148 @@
+{
+  "key": "b216",
+  "fn": "combinationSum3",
+  "types": [
+    "number",
+    "number"
+  ],
+  "returns": "array2d",
+  "compare": "unordered",
+  "cases": [
+    {
+      "label": "示例",
+      "args": [
+        3,
+        7
+      ],
+      "expected": [
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "source": "handbook"
+    },
+    {
+      "label": "示例",
+      "args": [
+        3,
+        9
+      ],
+      "expected": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "source": "handbook"
+    },
+    {
+      "label": "随机2",
+      "args": [
+        2,
+        7
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机3",
+      "args": [
+        2,
+        9
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机4",
+      "args": [
+        3,
+        7
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机5",
+      "args": [
+        3,
+        11
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机6",
+      "args": [
+        2,
+        10
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机7",
+      "args": [
+        2,
+        8
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机8",
+      "args": [
+        3,
+        12
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机9",
+      "args": [
+        2,
+        11
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机10",
+      "args": [
+        3,
+        10
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机11",
+      "args": [
+        3,
+        8
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机12",
+      "args": [
+        3,
+        9
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机13",
+      "args": [
+        2,
+        12
+      ],
+      "source": "random"
+    }
+  ]
+}

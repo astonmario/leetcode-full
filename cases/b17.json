@@ -1,0 +1,135 @@
+{
+  "key": "b17",
+  "fn": "letterCombinations",
+  "types": [
+    "string"
+  ],
+  "returns": "array",
+  "compare": "unordered",
+  "cases": [
+    {
+      "label": "示例",
+      "args": [
+        "23"
+      ],
+      "expected": [
+        "ad",
+        "ae",
+        "af",
+        "bd",
+        "be",
+        "bf",
+        "cd",
+        "ce",
+        "cf"
+      ],
+      "source": "handbook"
+    },
+    {
+      "label": "示例",
+      "args": [
+        ""
+      ],
+      "expected": [],
+      "source": "handbook"
+    },
+    {
+      "label": "边界",
+      "args": [
+        "23"
+      ],
+      "source": "boundary"
+    },
+    {
+      "label": "边界",
+      "args": [
+        "9"
+      ],
+      "source": "boundary"
+    },
+    {
+      "label": "随机4",
+      "args": [
+        "43"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机5",
+      "args": [
+        "57"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机6",
+      "args": [
+        "858"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机7",
+      "args": [
+        "98"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机8",
+      "args": [
+        "536"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机9",
+      "args": [
+        "6573"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机10",
+      "args": [
+        "7"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机11",
+      "args": [
+        "73"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机12",
+      "args": [
+        "979"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机13",
+      "args": [
+        "3444"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机14",
+      "args": [
+        "37"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机15",
+      "args": [
+        "67"
+      ],
+      "source": "random"
+    }
+  ]
+}

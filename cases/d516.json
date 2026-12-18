@@ -1,0 +1,125 @@
+{
+  "key": "d516",
+  "fn": "longestPalindromeSubseq",
+  "types": [
+    "string"
+  ],
+  "returns": "number",
+  "compare": "exact",
+  "cases": [
+    {
+      "label": "示例",
+      "args": [
+        "bbbab"
+      ],
+      "expected": 4,
+      "source": "handbook"
+    },
+    {
+      "label": "示例",
+      "args": [
+        "cbbd"
+      ],
+      "expected": 2,
+      "source": "handbook"
+    },
+    {
+      "label": "边界",
+      "args": [
+        "a"
+      ],
+      "source": "boundary"
+    },
+    {
+      "label": "边界",
+      "args": [
+        "abc"
+      ],
+      "source": "boundary"
+    },
+    {
+      "label": "随机4",
+      "args": [
+        "bbcca"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机5",
+      "args": [
+        "caaa"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机6",
+      "args": [
+        "acc"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机7",
+      "args": [
+        "abaccc"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机8",
+      "args": [
+        "ccaaa"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机9",
+      "args": [
+        "aacba"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机10",
+      "args": [
+        "b"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机11",
+      "args": [
+        "cbcbac"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机12",
+      "args": [
+        "cba"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机13",
+      "args": [
+        "bbb"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机14",
+      "args": [
+        "accb"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机15",
+      "args": [
+        "ab"
+      ],
+      "source": "random"
+    }
+  ]
+}

@@ -1,0 +1,652 @@
+{
+  "key": "429",
+  "fn": "levelOrder",
+  "types": [
+    "nary"
+  ],
+  "returns": "array",
+  "compare": "exact",
+  "cases": [
+    {
+      "label": "边界",
+      "args": [
+        {
+          "val": 1,
+          "children": []
+        }
+      ],
+      "source": "boundary"
+    },
+    {
+      "label": "边界",
+      "args": [
+        {
+          "val": 2,
+          "children": [
+            {
+              "val": 3,
+              "children": []
+            }
+          ]
+        }
+      ],
+      "source": "boundary"
+    },
+    {
+      "label": "随机2",
+      "args": [
+        {
+          "val": 3,
+          "children": [
+            {
+              "val": 17,
+              "children": [
+                {
+                  "val": 6,
+                  "children": [
+                    {
+                      "val": 24,
+                      "children": []
+                    },
+                    {
+                      "val": 30,
+                      "children": []
+                    },
+                    {
+                      "val": 22,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "val": 26,
+              "children": [
+                {
+                  "val": 11,
+                  "children": [
+                    {
+                      "val": 16,
+                      "children": []
+                    },
+                    {
+                      "val": 12,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "val": 16,
+                  "children": []
+                },
+                {
+                  "val": 22,
+                  "children": [
+                    {
+                      "val": 2,
+                      "children": []
+                    },
+                    {
+                      "val": 14,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机3",
+      "args": [
+        {
+          "val": 25,
+          "children": [
+            {
+              "val": 29,
+              "children": []
+            },
+            {
+              "val": 1,
+              "children": [
+                {
+                  "val": 29,
+                  "children": [
+                    {
+                      "val": 6,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "val": 12,
+                  "children": [
+                    {
+                      "val": 19,
+                      "children": []
+                    },
+                    {
+                      "val": 26,
+                      "children": []
+                    },
+                    {
+                      "val": 21,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "val": 16,
+                  "children": [
+                    {
+                      "val": 1,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "val": 26,
+              "children": [
+                {
+                  "val": 26,
+                  "children": []
+                },
+                {
+                  "val": 7,
+                  "children": [
+                    {
+                      "val": 10,
+                      "children": []
+                    },
+                    {
+                      "val": 24,
+                      "children": []
+                    },
+                    {
+                      "val": 3,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机4",
+      "args": [
+        {
+          "val": 5,
+          "children": [
+            {
+              "val": 20,
+              "children": []
+            },
+            {
+              "val": 22,
+              "children": []
+            }
+          ]
+        }
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机5",
+      "args": [
+        {
+          "val": 8,
+          "children": [
+            {
+              "val": 27,
+              "children": [
+                {
+                  "val": 15,
+                  "children": []
+                },
+                {
+                  "val": 13,
+                  "children": [
+                    {
+                      "val": 15,
+                      "children": []
+                    },
+                    {
+                      "val": 5,
+                      "children": []
+                    },
+                    {
+                      "val": 2,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "val": 16,
+              "children": [
+                {
+                  "val": 23,
+                  "children": [
+                    {
+                      "val": 11,
+                      "children": []
+                    },
+                    {
+                      "val": 6,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "val": 14,
+                  "children": [
+                    {
+                      "val": 11,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "val": 7,
+                  "children": [
+                    {
+                      "val": 24,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机6",
+      "args": [
+        {
+          "val": 3,
+          "children": [
+            {
+              "val": 5,
+              "children": [
+                {
+                  "val": 24,
+                  "children": [
+                    {
+                      "val": 5,
+                      "children": []
+                    },
+                    {
+                      "val": 13,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "val": 25,
+                  "children": [
+                    {
+                      "val": 18,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "val": 23,
+                  "children": [
+                    {
+                      "val": 8,
+                      "children": []
+                    },
+                    {
+                      "val": 5,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "val": 5,
+              "children": [
+                {
+                  "val": 3,
+                  "children": [
+                    {
+                      "val": 9,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "val": 3,
+              "children": [
+                {
+                  "val": 4,
+                  "children": [
+                    {
+                      "val": 28,
+                      "children": []
+                    },
+                    {
+                      "val": 9,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "val": 11,
+                  "children": [
+                    {
+                      "val": 25,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机7",
+      "args": [
+        {
+          "val": 26,
+          "children": [
+            {
+              "val": 8,
+              "children": [
+                {
+                  "val": 26,
+                  "children": [
+                    {
+                      "val": 12,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "val": 15,
+                  "children": [
+                    {
+                      "val": 22,
+                      "children": []
+                    },
+                    {
+                      "val": 4,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "val": 7,
+              "children": [
+                {
+                  "val": 15,
+                  "children": [
+                    {
+                      "val": 1,
+                      "children": []
+                    },
+                    {
+                      "val": 16,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "val": 12,
+                  "children": [
+                    {
+                      "val": 11,
+                      "children": []
+                    },
+                    {
+                      "val": 11,
+                      "children": []
+                    },
+                    {
+                      "val": 1,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "val": 21,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机8",
+      "args": [
+        {
+          "val": 16,
+          "children": []
+        }
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机9",
+      "args": [
+        {
+          "val": 29,
+          "children": []
+        }
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机10",
+      "args": [
+        {
+          "val": 24,
+          "children": [
+            {
+              "val": 19,
+              "children": []
+            }
+          ]
+        }
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机11",
+      "args": [
+        {
+          "val": 3,
+          "children": [
+            {
+              "val": 23,
+              "children": [
+                {
+                  "val": 6,
+                  "children": [
+                    {
+                      "val": 14,
+                      "children": []
+                    },
+                    {
+                      "val": 9,
+                      "children": []
+                    },
+                    {
+                      "val": 8,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "val": 15,
+                  "children": [
+                    {
+                      "val": 11,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "val": 12,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机12",
+      "args": [
+        {
+          "val": 3,
+          "children": []
+        }
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机13",
+      "args": [
+        {
+          "val": 5,
+          "children": [
+            {
+              "val": 11,
+              "children": [
+                {
+                  "val": 21,
+                  "children": [
+                    {
+                      "val": 7,
+                      "children": []
+                    },
+                    {
+                      "val": 29,
+                      "children": []
+                    },
+                    {
+                      "val": 3,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机14",
+      "args": [
+        {
+          "val": 11,
+          "children": [
+            {
+              "val": 13,
+              "children": [
+                {
+                  "val": 5,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机15",
+      "args": [
+        {
+          "val": 19,
+          "children": [
+            {
+              "val": 1,
+              "children": [
+                {
+                  "val": 21,
+                  "children": [
+                    {
+                      "val": 22,
+                      "children": []
+                    },
+                    {
+                      "val": 3,
+                      "children": []
+                    },
+                    {
+                      "val": 3,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "val": 24,
+                  "children": []
+                },
+                {
+                  "val": 1,
+                  "children": [
+                    {
+                      "val": 29,
+                      "children": []
+                    },
+                    {
+                      "val": 17,
+                      "children": []
+                    },
+                    {
+                      "val": 8,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "val": 22,
+              "children": []
+            },
+            {
+              "val": 28,
+              "children": []
+            }
+          ]
+        }
+      ],
+      "source": "random"
+    }
+  ]
+}

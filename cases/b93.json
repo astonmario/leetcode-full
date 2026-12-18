@@ -1,0 +1,137 @@
+{
+  "key": "b93",
+  "fn": "restoreIpAddresses",
+  "types": [
+    "string"
+  ],
+  "returns": "array",
+  "compare": "unordered",
+  "cases": [
+    {
+      "label": "示例",
+      "args": [
+        "25525511135"
+      ],
+      "expected": [
+        "255.255.11.135",
+        "255.255.111.35"
+      ],
+      "source": "handbook"
+    },
+    {
+      "label": "示例",
+      "args": [
+        "0000"
+      ],
+      "expected": [
+        "0.0.0.0"
+      ],
+      "source": "handbook"
+    },
+    {
+      "label": "示例",
+      "args": [
+        "101023"
+      ],
+      "expected": [
+        "1.0.10.23",
+        "1.0.102.3",
+        "10.1.0.23",
+        "10.10.2.3",
+        "101.0.2.3"
+      ],
+      "source": "handbook"
+    },
+    {
+      "label": "边界",
+      "args": [
+        ""
+      ],
+      "source": "boundary"
+    },
+    {
+      "label": "边界",
+      "args": [
+        "a"
+      ],
+      "source": "boundary"
+    },
+    {
+      "label": "边界",
+      "args": [
+        "abc"
+      ],
+      "source": "boundary"
+    },
+    {
+      "label": "随机6",
+      "args": [
+        "bccaa"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机7",
+      "args": [
+        "cc"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机8",
+      "args": [
+        "bb"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机9",
+      "args": [
+        "b"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机10",
+      "args": [
+        "c"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机11",
+      "args": [
+        "cbcbc"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机12",
+      "args": [
+        "accbc"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机13",
+      "args": [
+        "acc"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机14",
+      "args": [
+        "bbba"
+      ],
+      "source": "random"
+    },
+    {
+      "label": "随机15",
+      "args": [
+        "bcccba"
+      ],
+      "source": "random"
+    }
+  ]
+}
